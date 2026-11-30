@@ -65,6 +65,10 @@ find_package(KF6 ${KF6_MIN_VERSION} REQUIRED COMPONENTS
     QUIET
 )
 
+if(KF6_VERSION VERSION_GREATER_EQUAL "6.33.0")
+    add_definitions(-DQT_NO_QPAIR)
+endif()
+
 find_package(PlasmaActivities ${PROJECT_DEP_VERSION} REQUIRED)
 
 add_library(systemsettings_debug STATIC)
