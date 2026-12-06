@@ -1,0 +1,222 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: systemsettings\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-30 00:56+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: app/ExternalAppModule.cpp:26
+#, kde-format
+msgid "%1 is an external application and has been automatically launched"
+msgstr "%1 taşqi ilova bölib, avtomatik ravişda işga tuşirildi"
+
+#: app/ExternalAppModule.cpp:27
+#, kde-format
+msgid "Relaunch %1"
+msgstr "%1 ni qayta işga tuşiriş"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, ExternalModule)
+#: app/externalModule.ui:14
+#, kde-format
+msgid "Dialog"
+msgstr "Muloqot oynasi"
+
+#: app/main.cpp:61 app/SettingsBase.cpp:54
+#, kde-format
+msgid "Info Center"
+msgstr "Tizim axborot markazi"
+
+#: app/main.cpp:63
+#, kde-format
+msgid "Centralized and convenient overview of system information."
+msgstr "Tizim maʼlumotlarining markazlaşgan va qulay umumiy körinişi."
+
+#: app/main.cpp:65 app/main.cpp:76
+#, kde-format
+msgid "(c) 2009, Ben Cooksley"
+msgstr "(c) 2009, Ben Cooksley"
+
+#: app/main.cpp:72 app/qml/IntroPage.qml:51 app/SettingsBase.cpp:57
+#: runner/systemsettingsrunner.cpp:124
+#, kde-format
+msgid "System Settings"
+msgstr "Tizim sozlamalari"
+
+#: app/main.cpp:74
+#, kde-format
+msgid "Central configuration center by KDE."
+msgstr "KDE markaziy sozlaş markazi."
+
+#: app/main.cpp:87
+#, kde-format
+msgid "Ben Cooksley"
+msgstr "Ben Cooksley"
+
+#: app/main.cpp:87
+#, kde-format
+msgid "Maintainer"
+msgstr "Taʼminotçi"
+
+#: app/main.cpp:88
+#, kde-format
+msgid "Marco Martin"
+msgstr "Marco Martin"
+
+#: app/main.cpp:88
+#, kde-format
+msgid "Author"
+msgstr "Muallif"
+
+#: app/main.cpp:89
+#, kde-format
+msgid "Mathias Soeken"
+msgstr "Mathias Soeken"
+
+#: app/main.cpp:89
+#, kde-format
+msgid "Developer"
+msgstr "Dasturçi"
+
+#: app/main.cpp:90
+#, kde-format
+msgid "Will Stephenson"
+msgstr "Will Stephenson"
+
+#: app/main.cpp:90
+#, kde-format
+msgid "Internal module representation, internal module model"
+msgstr "Içki modul körinişi, içki modul modeli"
+
+#: app/main.cpp:98
+#, kde-format
+msgid "List all possible modules"
+msgstr "Barça mumkin bölgan modullarni sanaş"
+
+#: app/main.cpp:99 app/main.cpp:160
+#, kde-format
+msgid "Configuration module to open"
+msgstr "Oçiladigan sozlaş moduli"
+
+#: app/main.cpp:100 app/main.cpp:161
+#, kde-format
+msgid "Arguments for the module"
+msgstr "Modul uçun argumentlar"
+
+#: app/main.cpp:108
+#, kde-format
+msgid "The following modules are available:"
+msgstr "Quyidagi modullar mavjud:"
+
+#: app/main.cpp:126
+#, kde-format
+msgid "No description available"
+msgstr "Heç qanday taʼrif mavjud emas"
+
+#: app/ModuleView.cpp:186
+#, kde-format
+msgid "Reset all current changes to previous values"
+msgstr "Barça joriy özgarişlarni oldingi qiymatlarga qaytariş"
+
+#: app/ModuleView.cpp:279
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Scrollable area"
+msgstr "Aylantiriladigan soha"
+
+#: app/ModuleView.cpp:373
+#, kde-format
+msgid ""
+"The current page has unsaved changes.\n"
+"Apply the changes or discard them?"
+msgstr ""
+"Joriy sahifada saqlanmagan özgartirişlar bor.\n"
+"Özgartirişlarni qöllaysizmi yoki bekor qilasizmi?"
+
+#: app/ModuleView.cpp:378
+#, kde-format
+msgid "Apply Settings"
+msgstr "Sozlamalarni qöllaş"
+
+#: app/qml/CategoriesPage.qml:106
+#, kde-format
+msgctxt "A search yielded no results"
+msgid "No items matching your search"
+msgstr "Qidiruvingizga mos keladigan elementlar yöq"
+
+#: app/qml/HamburgerMenuButton.qml:25
+#, kde-format
+msgid "Show menu"
+msgstr "Menyuni körsatiş"
+
+#: app/qml/IntroPage.qml:44
+#, kde-format
+msgid "Plasma"
+msgstr "Plasma"
+
+#: app/qml/SubCategoryPage.qml:74
+#, kde-format
+msgctxt "@action:button go back"
+msgid "Back"
+msgstr "Orqaga"
+
+#. i18n: ectx: label, entry (HighlightNonDefaultSettings), group (systemsettings_sidebar_mode)
+#: app/SettingsBase.cpp:144 app/systemsettings-config.kcfg:8
+#, kde-format
+msgid "Highlight Changed Settings"
+msgstr "Özgargan sozlamalarni ajratib körsatiş"
+
+#: app/SettingsBase.cpp:152
+#, kde-format
+msgctxt ""
+"@option:check the pages being referred to here are System Settings KCMs"
+msgid "Show Inapplicable Pages"
+msgstr "Tegişli bölmagan sahifalarni körsatiş"
+
+#: app/SettingsBase.cpp:167
+#, kde-format
+msgid "Report a Bug in the Current Page…"
+msgstr "Joriy sahifadagi xato haqida xabar beriş…"
+
+#: app/SidebarMode.cpp:600
+#, kde-format
+msgid "Sidebar"
+msgstr "Yon panel"
+
+#: app/SidebarMode.cpp:669
+#, kde-format
+msgid "Most Used"
+msgstr "Eng köp işlatilgan"
+
+#: runner/systemsettingsrunner.cpp:33
+#, kde-format
+msgid "Finds system settings modules whose names or descriptions match :q:"
+msgstr ""
+"Nomi yoki tavsifi :q: ga mos keladigan tizim sozlamalari modullarini topadi"
+
+#: runner/systemsettingsrunner.cpp:122
+#, kde-format
+msgid "System Information"
+msgstr "Tizim maʼlumotlari"
