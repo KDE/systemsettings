@@ -77,6 +77,7 @@
   <name xml:lang="tr">Sistem Ayarları</name>
   <name xml:lang="ug">سىستېما تەڭشىكى</name>
   <name xml:lang="uk">Системні параметри</name>
+  <name xml:lang="uz">Tizim sozlamalari</name>
   <name xml:lang="vi">Thiết lập hệ thống</name>
   <name xml:lang="zh-CN">系统设置</name>
   <name xml:lang="zh-TW">系統設定</name>
@@ -128,6 +129,7 @@
   <summary xml:lang="tr">Sistem davranışını ve görünüşünü yapılandırın</summary>
   <summary xml:lang="ug">سىستېمىنىڭ مەشغۇلاتى ۋە قىياپىتىنى سەپلەيدۇ</summary>
   <summary xml:lang="uk">Налаштовування поведінки і вигляду системи</summary>
+  <summary xml:lang="uz">Tizimning xulq-atvori va körinişini sozlaş</summary>
   <summary xml:lang="zh-CN">配置系统的行为和外观</summary>
   <summary xml:lang="zh-TW">設定系統的外觀與行為</summary>
   <icon type="stock">systemsettings</icon>
@@ -190,6 +192,7 @@
     <p xml:lang="tr">Sistem Ayarları, gereksinimlerinizi daha iyi karşılaması için KDE Plasma masaüstünüzü yapılandırmanıza ve ince ayarlar yapmanıza olanak tanır.</p>
     <p xml:lang="ug">سىستېما تەڭشىكى KDE Plasma ئۈستەلئۈستى مۇھىتىنى ئېھتىياجىڭىز بويىچە سەپلەپ ۋە تەڭشىشىڭىزگە يول قويىدۇ.</p>
     <p xml:lang="uk">За допомогою програми «Системні параметри» ви можете налаштувати та скоригувати поведінку вашої стільниці Плазми так, щоб вона відповідала вашим уподобанням.</p>
+    <p xml:lang="uz">Tizim sozlamalari KDE Plasma iş stolingizni ehtiyojlaringizga töliq moslaştiriş va sozlaş imkonini beradi.</p>
     <p xml:lang="vi">"Thiết lập hệ thống" cho phép bạn cấu hình và điều chỉnh bàn làm việc Plasma KDE phù hợp hơn với nhu cầu của bạn.</p>
     <p xml:lang="zh-CN">系统设置工具让您可以按需配置和调整 KDE Plasma 桌面环境。</p>
     <p xml:lang="zh-TW">《系統設定》讓你能設定及調整您的 KDE Plasma 桌面，以讓其更符合您的需求。</p>
