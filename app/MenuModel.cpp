@@ -193,6 +193,8 @@ QVariant MenuModel::data(const QModelIndex &index, int role) const
     case MenuModel::AuxiliaryActionRole:
         if (mi->moduleData()) {
             theData.setValue(QVariant::fromValue(mi->moduleData()->auxiliaryAction()));
+        } else {
+            theData.setValue(nullptr);
         }
         break;
     default:
