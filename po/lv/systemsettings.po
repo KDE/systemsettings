@@ -57,7 +57,7 @@ msgstr "Informācijas centrs"
 #: app/main.cpp:63
 #, kde-format
 msgid "Centralized and convenient overview of system information."
-msgstr "Centralizēts un ērts sistēmas informācijas pārskats"
+msgstr "Centralizēts un ērts sistēmas informācijas pārskats."
 
 #: app/main.cpp:65 app/main.cpp:76
 #, kde-format
@@ -123,7 +123,7 @@ msgstr "Uzskaitīt visus iespējamos moduļus"
 #: app/main.cpp:99 app/main.cpp:160
 #, kde-format
 msgid "Configuration module to open"
-msgstr "Konfigurēt atveramo moduli"
+msgstr "Atveramais konfigurācijas modulis"
 
 #: app/main.cpp:100 app/main.cpp:161
 #, kde-format
@@ -143,7 +143,7 @@ msgstr "Apraksts nav pieejams"
 #: app/ModuleView.cpp:186
 #, kde-format
 msgid "Reset all current changes to previous values"
-msgstr "Atstatīt pašreizējās izmaiņas uz sākotnējām vērtībām"
+msgstr "Atiestatīt visas pašreizējās izmaiņas uz iepriekšējām vērtībām"
 
 #: app/ModuleView.cpp:279
 #, kde-format
@@ -213,18 +213,18 @@ msgstr "Sānu josla"
 #: app/SidebarMode.cpp:669
 #, kde-format
 msgid "Most Used"
-msgstr "Visbiežāk izmantots"
+msgstr "Visbiežāk izmantotie"
 
 #: runner/systemsettingsrunner.cpp:33
 #, kde-format
 msgid "Finds system settings modules whose names or descriptions match :q:"
 msgstr ""
-"Atrod sistēmas izmaiņu moduļus, kuru nosaukumi vai apraksti atbilst :q:"
+"Atrod sistēmas iestatījumu moduļus, kuru nosaukumi vai apraksti atbilst :q:"
 
 #: runner/systemsettingsrunner.cpp:122
 #, kde-format
 msgid "System Information"
-msgstr "Sistēmas iestatījumi"
+msgstr "Sistēmas informācija"
 
 #~ msgid "Show intro page"
 #~ msgstr "Rādīt ievada lapu"
