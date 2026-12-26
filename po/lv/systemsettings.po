@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: systemsettings\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-19 01:02+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -37,7 +37,7 @@ msgstr ""
 #: app/ExternalAppModule.cpp:26
 #, kde-format
 msgid "%1 is an external application and has been automatically launched"
-msgstr "„%1“ ir ārēja programma, kas ir automātiski palaista"
+msgstr "„%1“ ir ārēja lietotne, kas ir automātiski palaista"
 
 #: app/ExternalAppModule.cpp:27
 #, kde-format
@@ -192,7 +192,7 @@ msgstr "Atpakaļ"
 #: app/SettingsBase.cpp:144 app/systemsettings-config.kcfg:8
 #, kde-format
 msgid "Highlight Changed Settings"
-msgstr "Iekrāsot izmainītos iestatījumus"
+msgstr "Izcelt mainītos iestatījumus"
 
 #: app/SettingsBase.cpp:152
 #, kde-format
@@ -265,7 +265,6 @@ msgstr "Sistēmas informācija"
 #~ msgstr "Izmantotā skata iekšējais nosaukums"
 
 #, fuzzy
-#~| msgid "Icon View"
 #~ msgid "Switch to Icon View"
 #~ msgstr "Ikonu skats"
 
@@ -276,7 +275,6 @@ msgstr "Sistēmas informācija"
 #~ msgstr "Parāda kontroles moduļus kategorizētu ikonu skatā."
 
 #, fuzzy
-#~| msgid "Apply Settings"
 #~ msgid "All Settings"
 #~ msgstr "Pielietot izmaiņas"
 
@@ -284,7 +282,6 @@ msgstr "Sistēmas informācija"
 #~ msgstr "Tastatūras īsceļš: %1"
 
 #, fuzzy
-#~| msgid "Provides a categorized icons view of control modules."
 #~ msgid "Provides a categorized sidebar for control modules."
 #~ msgstr "Parāda kontroles moduļus kategorizētu ikonu skatā."
 
@@ -301,7 +298,6 @@ msgstr "Sistēmas informācija"
 #~ msgstr "Rādīt detalizētas paskaidres"
 
 #, fuzzy
-#~| msgid "Configure"
 #~ msgid "Configure…"
 #~ msgstr "Konfigurēt"
 
@@ -341,18 +337,14 @@ msgstr "Sistēmas informācija"
 #~ msgstr "Automātiski izvērst pirmo līmeni"
 
 #, fuzzy
-#~| msgctxt "Search through a list of control modules"
-#~| msgid "Search"
 #~ msgid "Search..."
 #~ msgstr "Meklēt"
 
 #, fuzzy
-#~| msgid "System Settings"
 #~ msgid "System Settings Handbook"
 #~ msgstr "Sistēmas iestatījumi"
 
 #, fuzzy
-#~| msgid "About %1"
 #~ msgid "About KDE"
 #~ msgstr "Par %1"
 
