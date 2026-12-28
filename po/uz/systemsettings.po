@@ -113,7 +113,7 @@ msgstr "Içki modul körinişi, içki modul modeli"
 #: app/main.cpp:98
 #, kde-format
 msgid "List all possible modules"
-msgstr "Barça mumkin bölgan modullarni sanaş"
+msgstr "Barça mumkin bölgan modullar röyxatini körsatiş"
 
 #: app/main.cpp:99 app/main.cpp:160
 #, kde-format
